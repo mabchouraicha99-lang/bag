@@ -1,0 +1,105 @@
+{
+  "best_model": "Lasso",
+  "usd_to_mad": 9.3,
+  "selection_rule": "lowest mean 5-fold CV RMSE on the training set, baseline excluded; test set not used for selection",
+  "cv_rmse_mean_mad": 364.26428974622866,
+  "cv_rmse_std_mad": 1.4132263882100977,
+  "predicts_constant": true,
+  "test_metrics": {
+    "MAE_MAD": 315.2513864068825,
+    "RMSE_MAD": 364.2556133509175,
+    "R2": -5.019848634302271e-05
+  },
+  "baseline_test_metrics": {
+    "MAE_MAD": 315.2513864068825,
+    "RMSE_MAD": 364.2556133509175,
+    "R2": -5.019848634302271e-05
+  },
+  "features": [
+    "Brand",
+    "Material",
+    "Size",
+    "Laptop Compartment",
+    "Waterproof",
+    "Style",
+    "Color",
+    "Compartments",
+    "Weight Capacity (kg)"
+  ],
+  "numeric_features": [
+    "Compartments",
+    "Weight Capacity (kg)"
+  ],
+  "categorical_features": [
+    "Brand",
+    "Material",
+    "Size",
+    "Laptop Compartment",
+    "Waterproof",
+    "Style",
+    "Color"
+  ],
+  "categorical_options": {
+    "Brand": [
+      "Adidas",
+      "Jansport",
+      "Nike",
+      "Puma",
+      "Under Armour"
+    ],
+    "Material": [
+      "Canvas",
+      "Leather",
+      "Nylon",
+      "Polyester"
+    ],
+    "Size": [
+      "Large",
+      "Medium",
+      "Small"
+    ],
+    "Laptop Compartment": [
+      "No",
+      "Yes"
+    ],
+    "Waterproof": [
+      "No",
+      "Yes"
+    ],
+    "Style": [
+      "Backpack",
+      "Messenger",
+      "Tote"
+    ],
+    "Color": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Green",
+      "Pink",
+      "Red"
+    ]
+  },
+  "compartments_range": [
+    1,
+    10
+  ],
+  "weight_range_kg": [
+    5.0,
+    30.0
+  ],
+  "price_range_mad": [
+    139.5,
+    1395.0
+  ],
+  "n_train": 39876,
+  "n_test": 9970,
+  "random_state": 42,
+  "versions": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
